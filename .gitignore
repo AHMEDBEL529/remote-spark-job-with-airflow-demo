@@ -1,12 +1,19 @@
-.git
-.DS_Store # macOS specific ignore
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets & local runtime files
+.env
 airflow_settings.yaml
-__pycache__/
-astro
-.venv
-spark/
-docker-compose-spark.yml
 airflow-webserver.pid
 webserver_config.py
 airflow.cfg
 airflow.db
+
+# Python & local binaries
+__pycache__/
+*.py[cod]
+.venv/
+astro
+spark/
